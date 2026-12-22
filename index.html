@@ -3,23 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Maraki Teferi Kassa · Software Engineer &amp; Emerging AI Security Researcher</title>
-  <meta name="description" content="Maraki Teferi Kassa: Computer Science & Engineering graduate (ASTU), full-stack developer, and emerging researcher in AI for cybersecurity, vulnerability detection, and trustworthy AI.">
+  <title>Maraki Teferi Kassa · Software Engineer &amp; ML Security Researcher</title>
+  <meta name="description" content="Maraki Teferi Kassa, Computer Science & Engineering graduate (ASTU), full-stack developer and emerging researcher in AI for cybersecurity, privacy in machine learning and trustworthy AI.">
   <meta name="author" content="Maraki Teferi Kassa">
-  <meta name="theme-color" content="#070a12">
+  <meta name="theme-color" content="#0d0d0c">
   <link rel="canonical" href="https://marakiteferi.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Maraki Teferi Kassa">
-  <meta property="og:description" content="Full-stack developer and emerging researcher at the intersection of AI, cybersecurity, and trustworthy computing.">
+  <meta property="og:description" content="Full-stack developer and emerging researcher working where software engineering meets machine learning security.">
   <meta property="og:url" content="https://marakiteferi.github.io/">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070a12'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='%235eead4'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d0c'/%3E%3Crect x='20' y='20' width='6' height='6' fill='%23ff4f1a'/%3E%3Ctext x='6' y='24' font-family='Arial' font-weight='900' font-size='19' fill='%23ece7dc'%3EM%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    document.documentElement.classList.add('js');
   </script>
   <script type="application/ld+json">
   {
@@ -38,347 +39,325 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav" id="nav">
-    <a href="#top" class="mark" aria-label="Maraki Teferi Kassa, home">
-      <span class="mark-glyph">M</span><span class="mark-text">Maraki Teferi</span>
-    </a>
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-top"><span>MTK / Portfolio</span><span>Adama, ET</span></div>
+    <div class="loader-count"><span id="count">000</span></div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <header class="nav">
+    <a href="#top" class="nav-mark" aria-label="Home">M<span>·</span>T<span>·</span>K</a>
     <nav id="menu" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#research">Research</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#services">Services</a>
-      <a href="#contact" class="nav-cta">Contact</a>
+      <a href="#research"><i>01</i>Research</a>
+      <a href="#work"><i>02</i>Work</a>
+      <a href="#about"><i>03</i>About</a>
+      <a href="#services"><i>04</i>Services</a>
+      <a href="#contact"><i>05</i>Contact</a>
     </nav>
-    <button class="icon-btn" id="theme-toggle" aria-label="Switch colour theme">
-      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-    </button>
-    <button class="icon-btn menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-      <span></span><span></span>
-    </button>
+    <div class="nav-right">
+      <span class="clock" aria-label="Local time in Adama"><span id="clock">--:--</span> EAT</span>
+      <button class="theme-btn" id="theme-toggle" aria-label="Switch colour theme"><span></span></button>
+      <button class="menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
   </header>
 
   <main id="main">
-    <!-- ============ HERO ============ -->
+
+    <!-- ================= HERO ================= -->
     <section class="hero" id="top">
-      <canvas id="net" aria-hidden="true"></canvas>
-      <div class="hero-inner">
-        <p class="kicker"><span class="dot"></span>Adama, Ethiopia · Open to remote work worldwide</p>
-        <h1 class="name">Maraki<br><em>Teferi Kassa</em></h1>
-        <p class="headline">Computer Science &amp; Engineering Graduate <span>/</span> Full-Stack Developer <span>/</span> Emerging AI &amp; Cybersecurity Researcher</p>
-        <p class="pitch">Building practical software solutions and exploring the intersection of artificial intelligence, cybersecurity, and trustworthy computing.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#work">Explore my work <span aria-hidden="true">→</span></a>
-          <a class="btn" href="cv/Maraki-Teferi-Kassa-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-meta">
+        <p><span class="k">Index</span> Personal site, v2</p>
+        <p><span class="k">Based</span> Adama, Ethiopia<br>8.54°N, 39.27°E</p>
+        <p><span class="k">Status</span> <b class="live"></b>Open to research &amp; freelance work</p>
+      </div>
+      <h1 class="hero-name" aria-label="Maraki Teferi Kassa">
+        <span class="line"><span class="word">Maraki</span></span>
+        <span class="line"><span class="word">Teferi</span></span>
+        <span class="line indent"><span class="word">Kassa</span></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="hero-role">Computer Science &amp; Engineering graduate. Full-stack developer. Emerging researcher in AI &amp; cybersecurity.</p>
+        <p class="hero-pitch">I build practical software, and I study how machine learning systems leak, fail and can be made more trustworthy.</p>
+        <div class="hero-cta">
+          <a class="pill solid" href="#work" data-cursor="Scroll">See the work <span aria-hidden="true">↓</span></a>
+          <a class="pill" href="cv/Maraki-Teferi-Kassa-CV.pdf" download data-cursor="PDF">Download CV</a>
         </div>
       </div>
-      <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span></span></a>
+      <div class="scroll-hint" aria-hidden="true"><span>Scroll</span><i></i></div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about">
-      <div class="label reveal"><span>01</span>About</div>
-      <div class="about-grid">
-        <p class="lead reveal">I'm a Computer Science and Engineering graduate from <strong>Adama Science and Technology University</strong>, working where solid software engineering meets <em>artificial intelligence</em> and <em>cybersecurity</em>.</p>
-        <div class="about-body reveal">
-          <p>My experience includes developing full-stack applications, designing backend systems, implementing workflow automation, and exploring machine learning and security-related technologies.</p>
-          <p>I have contributed to projects in intelligent document management, security operations training, semantic search, and information retrieval. Through them I've built practical experience with system architecture, backend development, database design, application security, and integrating intelligent capabilities into software.</p>
-          <p>My current academic interests lie in security-focused machine learning, vulnerability detection, adversarial machine learning, and trustworthy AI. I'm keen to collaborate with researchers, pursue graduate research, and work with clients who need reliable, thoughtfully engineered software.</p>
+    <!-- ================= TICKER ================= -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Machine learning security</span><b>✳</b><span>Full-stack engineering</span><b>✳</b><span>Privacy in ML</span><b>✳</b><span>Workflow automation</span><b>✳</b><span>Trustworthy AI</span><b>✳</b><span>Semantic search</span><b>✳</b>
+        <span>Machine learning security</span><b>✳</b><span>Full-stack engineering</span><b>✳</b><span>Privacy in ML</span><b>✳</b><span>Workflow automation</span><b>✳</b><span>Trustworthy AI</span><b>✳</b><span>Semantic search</span><b>✳</b>
+      </div>
+    </div>
+
+    <!-- ================= STATEMENT ================= -->
+    <section class="statement">
+      <p class="tag">(Intro)</p>
+      <p class="statement-text" data-split>Most of my work sits between two questions. How do you build software that holds up in real institutions? And what happens when the machine learning inside it starts telling people more than it should?</p>
+    </section>
+
+    <!-- ================= RESEARCH ================= -->
+    <section class="research" id="research">
+      <header class="sec-head">
+        <p class="sec-num">01</p>
+        <h2 class="sec-title"><span class="mask"><span>Research</span></span></h2>
+        <p class="sec-note">Independent study.<br>Reproduction &amp; extension.</p>
+      </header>
+
+      <article class="paper">
+        <div class="paper-left">
+          <p class="paper-kicker">Privacy in machine learning</p>
+          <h3 class="paper-title">Membership leakage via model explanations</h3>
+          <p class="paper-q">Can a model's explanations reveal whether a specific record was in its training data?</p>
+          <p class="paper-body">I reproduced Shokri, Strobel &amp; Zick (2021), <cite>On the Privacy Risks of Model Explanations</cite>, on CIFAR-10, then extended it with an attribution-clipping defence inspired by <cite>DeepLeak</cite> (Ben Hmida et al., IEEE SaTML 2026).</p>
+          <ol class="paper-steps">
+            <li><span>01</span>Trained target and shadow CNNs on disjoint splits. Computed Saliency and Integrated Gradients with Captum.</li>
+            <li><span>02</span>Attacked explanation summary statistics. Compared against loss, LiRA-style and confidence-only baselines over 3 seeds, reporting TPR at 0.1%, 1% and 5% FPR.</li>
+            <li><span>03</span>Found a softmax-saturation tie artifact that zeroes the loss attack's low-FPR TPR, and fixed it with a logit-scaled score.</li>
+            <li><span>04</span>Clipped attributions at the 90th to 99th percentile. Leakage dropped by under one point, so simple clipping is not enough.</li>
+          </ol>
+          <div class="links">
+            <a href="https://github.com/marakiteferi/Deep_leak" target="_blank" rel="noopener" data-cursor="Code">Code &amp; results ↗</a>
+            <a href="https://arxiv.org/abs/1907.00164" target="_blank" rel="noopener" data-cursor="arXiv">Original paper ↗</a>
+            <a href="https://arxiv.org/abs/2601.03429" target="_blank" rel="noopener" data-cursor="arXiv">DeepLeak ↗</a>
+          </div>
         </div>
-        <dl class="facts reveal">
-          <div><dt>Focus</dt><dd>AI × Security</dd></div>
-          <div><dt>Builds</dt><dd>Full-stack systems</dd></div>
-          <div><dt>Based in</dt><dd>Adama, ET</dd></div>
-          <div><dt>Open to</dt><dd>Research &amp; freelance</dd></div>
+
+        <figure class="paper-fig">
+          <div class="fig-big">
+            <p class="fig-num"><span data-count="54.1">54.1</span>%</p>
+            <p class="fig-cap">Attack accuracy from Integrated Gradients explanations alone, against 49.4% from confidence scores. Chance is 50%.</p>
+          </div>
+          <div class="chart" role="img" aria-label="Membership attack accuracy, mean of 3 seeds: loss or logit-scaled 64.8%, Integrated Gradients 54.1%, Saliency 51.6%, confidence only 49.4%. Chance is 50%.">
+            <div class="chart-axis"><span>40</span><span>50</span><span>60</span><span>70%</span></div>
+            <div class="row"><span class="r-l">Loss / logit-scaled</span><span class="r-t"><i style="--v:64.76"></i></span><span class="r-v">64.8</span></div>
+            <div class="row hot"><span class="r-l">Integrated Gradients</span><span class="r-t"><i style="--v:54.07"></i></span><span class="r-v">54.1</span></div>
+            <div class="row hot"><span class="r-l">Saliency</span><span class="r-t"><i style="--v:51.61"></i></span><span class="r-v">51.6</span></div>
+            <div class="row"><span class="r-l">Confidence only</span><span class="r-t"><i style="--v:49.43"></i></span><span class="r-v">49.4</span></div>
+            <div class="chance"><span>chance</span></div>
+          </div>
+          <figcaption><span>Fig. 1</span> Membership-inference attack accuracy on CIFAR-10, mean of three seeds. Data from <code>results/multi_seed_results_v3.json</code>.</figcaption>
+        </figure>
+      </article>
+
+      <div class="interests">
+        <p class="tag">(Interests)</p>
+        <ul>
+          <li>AI for cybersecurity</li>
+          <li>Security-focused machine learning</li>
+          <li>Software vulnerability detection</li>
+          <li>Adversarial machine learning</li>
+          <li>Trustworthy &amp; secure AI</li>
+          <li>Intelligent security analysis</li>
+        </ul>
+        <p class="interests-note">Publications: none yet. Further experiments on explanation privacy will be added here as they're done.</p>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="work" id="work">
+      <header class="sec-head">
+        <p class="sec-num">02</p>
+        <h2 class="sec-title"><span class="mask"><span>Selected work</span></span></h2>
+        <p class="sec-note">Engineering projects.<br><span class="desk-only">Keep scrolling →</span></p>
+      </header>
+
+      <div class="hwrap">
+        <div class="htrack">
+
+          <article class="panel">
+            <div class="panel-top"><span class="p-idx">(01)</span><span>Capstone · Team project</span></div>
+            <div class="panel-art art-flow" aria-hidden="true">
+              <svg viewBox="0 0 420 260">
+                <g class="draw" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <path d="M108 60 H150 V130 H210"/><path d="M108 200 H150 V130"/>
+                  <path d="M270 130 H320 V60 H340"/><path d="M320 130 V200 H340"/>
+                </g>
+                <g class="nodes" font-family="IBM Plex Mono, monospace" font-size="10">
+                  <rect x="12" y="46" width="96" height="28"/><text x="22" y="64">draft.pdf</text>
+                  <rect x="12" y="186" width="96" height="28"/><text x="22" y="204">upload.pdf</text>
+                  <rect x="210" y="116" width="60" height="28" class="on"/><text x="220" y="134">review</text>
+                  <rect x="340" y="46" width="70" height="28"/><text x="350" y="64">approve</text>
+                  <rect x="340" y="186" width="70" height="28"/><text x="350" y="204">archive</text>
+                </g>
+                <text x="12" y="250" font-family="IBM Plex Mono, monospace" font-size="9" class="hash">h₀ 9f2c…e41a → h₁ 3b7d…08c2 → h₂ a1e9…77f0</text>
+              </svg>
+            </div>
+            <h3>E-Flow</h3>
+            <p class="p-sub">Document tracking &amp; workflow management for universities</p>
+            <p class="p-body">Built the backend, workflow logic and integrations. Added role-based access control and document integrity checks using HMAC/SHA-256 hash chaining. Explored OCR for incoming paperwork.</p>
+            <p class="p-stack">React · TypeScript · Node.js · Express · Prisma · PostgreSQL · React Flow</p>
+            <div class="links"><a href="https://github.com/marakiteferi/eflow-system-v2" target="_blank" rel="noopener" data-cursor="Code">GitHub ↗</a><span class="muted">Live demo soon</span></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-top"><span class="p-idx">(02)</span><span>Automation · LLM</span></div>
+            <div class="panel-art art-chat" aria-hidden="true">
+              <p class="c-in"><b>@ethio_jobs</b>Backend Developer (Node.js), Addis Ababa, 2+ yrs</p>
+              <p class="c-in"><b>@jobs_et</b>የሶፍትዌር ኢንጂነር ክፍት የስራ ቦታ</p>
+              <p class="c-mid">gemini → score each post per person</p>
+              <p class="c-out"><b>2 matches today</b>Backend Developer · 86 · APPLY<br>Software Engineer · 72 · CONSIDER</p>
+            </div>
+            <h3>Job Assistant</h3>
+            <p class="p-sub">Job matching from Telegram channels, in English &amp; Amharic</p>
+            <p class="p-body">Reads Ethiopian job channels and uses Gemini structured output to score how well each post fits each person, with a short reason. Runs daily on GitHub Actions with prefiltering, batched calls and de-duplicated alerts.</p>
+            <p class="p-stack">Python · Gemini API · Telethon · SQLite · GitHub Actions</p>
+            <div class="links"><span class="muted">Private repository, available on request</span></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-top"><span class="p-idx">(03)</span><span>Security</span></div>
+            <div class="panel-art art-log" aria-hidden="true">
+<pre><span class="d">02:11:07</span> INFO  4624 logon   WS-07
+<span class="d">02:11:42</span> WARN  4688 proc    powershell -enc
+<span class="d">02:12:03</span> <em>ALERT T1059.001</em>
+<span class="d">02:12:19</span> WARN  lateral WS-07 → SRV-02
+<span class="d">02:12:55</span> <em>ALERT T1021.002</em>
+<span class="d">02:13:10</span> <span class="cur">_</span></pre>
+            </div>
+            <h3>ThreatTrail</h3>
+            <p class="p-sub">A training environment for SOC analysts</p>
+            <p class="p-body">Built the infrastructure and training workflows for investigating simulated attacks through security logs and Mordor datasets, mapped to MITRE ATT&amp;CK techniques.</p>
+            <p class="p-stack">Python · Security logs · Mordor · MITRE ATT&amp;CK</p>
+            <div class="links"><a href="https://github.com/marakiteferi/threat-trail" target="_blank" rel="noopener" data-cursor="Code">GitHub ↗</a></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-top"><span class="p-idx">(04)</span><span>Information retrieval</span></div>
+            <div class="panel-art art-vec" aria-hidden="true">
+              <svg viewBox="0 0 420 260">
+                <g class="pts">
+                  <circle cx="90" cy="70" r="3"/><circle cx="110" cy="58" r="2.5"/><circle cx="76" cy="88" r="2.5"/><circle cx="118" cy="86" r="2"/>
+                  <circle cx="190" cy="200" r="2.5"/><circle cx="172" cy="214" r="2"/><circle cx="208" cy="218" r="2.5"/>
+                  <circle cx="330" cy="70" r="2"/><circle cx="350" cy="90" r="2.5"/>
+                </g>
+                <g class="near"><circle cx="292" cy="160" r="3.5"/><circle cx="312" cy="146" r="3"/><circle cx="276" cy="176" r="3"/><circle cx="318" cy="178" r="3"/></g>
+                <circle class="ring" cx="296" cy="164" r="44"/>
+                <circle class="q" cx="296" cy="164" r="5"/>
+                <text x="150" y="120" font-family="IBM Plex Mono, monospace" font-size="10">query: "tenant eviction notice"</text>
+              </svg>
+            </div>
+            <h3>Smart Document Search</h3>
+            <p class="p-sub">Search documents by meaning, including legal texts</p>
+            <p class="p-body">Retrieves documents by what they mean rather than exact keyword matches. Built the interface and backend, using embedding-based search over a vector database.</p>
+            <p class="p-stack">Next.js · TypeScript · Tailwind CSS · Pinecone</p>
+            <div class="links"><a href="https://github.com/marakiteferi/smart-document-search-application" target="_blank" rel="noopener" data-cursor="Code">GitHub ↗</a></div>
+          </article>
+
+          <article class="panel panel-end">
+            <p class="end-big">More on<br>GitHub</p>
+            <a class="pill solid" href="https://github.com/marakiteferi" target="_blank" rel="noopener" data-cursor="Visit">github.com/marakiteferi ↗</a>
+          </article>
+        </div>
+      </div>
+      <div class="hprogress" aria-hidden="true"><i></i></div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+      <header class="sec-head">
+        <p class="sec-num">03</p>
+        <h2 class="sec-title"><span class="mask"><span>About</span></span></h2>
+        <p class="sec-note">Background,<br>education &amp; tools.</p>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">I studied Computer Science and Engineering at Adama Science and Technology University, and I learn best by building things people actually use.</p>
+          <p>I've worked on full-stack applications, backend systems and workflow automation, and on adding features like semantic search and OCR to them. Along the way I got interested in what goes wrong: access control, integrity, and how ML models leak information. That's where my research is heading, at the meeting point of AI and security.</p>
+          <p>I'm looking for graduate research positions and collaborators, and I take on freelance projects for people who need software that works.</p>
+        </div>
+
+        <div class="edu">
+          <p class="tag">(Education)</p>
+          <h3>B.Sc. Computer Science &amp; Engineering</h3>
+          <p>Adama Science and Technology University (ASTU), Ethiopia</p>
+          <p class="edu-proj"><span>Final-year project</span>E-Flow: document tracking and workflow management with RBAC and hash-chained integrity verification.</p>
+        </div>
+      </div>
+
+      <div class="skills">
+        <p class="tag">(Toolbox)</p>
+        <dl>
+          <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, SQL</dd></div>
+          <div><dt>Web</dt><dd>React, Next.js, Tailwind CSS, Node.js, Express, REST APIs</dd></div>
+          <div><dt>Data</dt><dd>PostgreSQL, Supabase, SQLite, Prisma, Drizzle, Pinecone</dd></div>
+          <div><dt>ML</dt><dd>PyTorch, Captum, scikit-learn, Gemini API, semantic search, OCR</dd></div>
+          <div><dt>Security</dt><dd>Membership inference, RBAC, application security, cryptographic hashing, security event analysis</dd></div>
+          <div><dt>Ops</dt><dd>Git, GitHub Actions, Vercel, Cloudinary</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- ============ PROJECTS ============ -->
-    <section class="section" id="work">
-      <div class="label reveal"><span>02</span>Selected Projects</div>
-      <h2 class="section-title reveal">Engineering work, built to be <em>used</em>.</h2>
+    <!-- ================= SERVICES ================= -->
+    <section class="services" id="services">
+      <header class="sec-head">
+        <p class="sec-num">04</p>
+        <h2 class="sec-title"><span class="mask"><span>For clients</span></span></h2>
+        <p class="sec-note">A few freelance projects<br>at a time, idea to deploy.</p>
+      </header>
 
-      <!-- E-Flow -->
-      <article class="project p-eflow reveal">
-        <div class="project-visual" aria-hidden="true">
-          <svg viewBox="0 0 400 300">
-            <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="var(--a1)"/><stop offset="1" stop-color="var(--a2)"/></linearGradient></defs>
-            <g class="flow-edges" fill="none" stroke="url(#g1)" stroke-width="1.5">
-              <path d="M70 80 C140 80 140 150 200 150"/><path d="M70 220 C140 220 140 150 200 150"/>
-              <path d="M200 150 C260 150 260 90 330 90"/><path d="M200 150 C260 150 260 210 330 210"/>
-            </g>
-            <g class="flow-nodes">
-              <rect x="30" y="62" width="80" height="36" rx="8"/><rect x="30" y="202" width="80" height="36" rx="8"/>
-              <rect x="160" y="132" width="80" height="36" rx="8" class="hot"/>
-              <rect x="290" y="72" width="80" height="36" rx="8"/><rect x="290" y="192" width="80" height="36" rx="8"/>
-            </g>
-            <g class="flow-text" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">
-              <text x="70" y="84">draft</text><text x="70" y="224">upload</text><text x="200" y="154">review</text>
-              <text x="330" y="94">approve</text><text x="330" y="214">archive</text>
-            </g>
-            <g class="hash" font-family="JetBrains Mono, monospace" font-size="9">
-              <text x="30" y="275">sha256 ▸ 9f2c…e41a ▸ 3b7d…08c2 ▸ a1e9…77f0</text>
-            </g>
-          </svg>
-        </div>
-        <div class="project-body">
-          <p class="meta"><span class="num">01</span> Capstone · Engineering</p>
-          <h3>E-Flow</h3>
-          <p class="sub">Intelligent document tracking &amp; workflow management</p>
-          <p>A university-oriented platform that improves how institutions create, track, process, and manage official documents.</p>
-          <ul class="points">
-            <li>Collaborative capstone with major implementation contributions: backend, workflow logic, and system integrations.</li>
-            <li>Role-based access control and document security mechanisms.</li>
-            <li>Document integrity verification using HMAC/SHA-256 hash chaining.</li>
-            <li>Explored OCR and electronic document processing.</li>
-          </ul>
-          <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>Tailwind CSS</li><li>React Flow</li></ul>
-          <div class="links">
-            <a href="https://github.com/marakiteferi/eflow-system-v2" target="_blank" rel="noopener">GitHub ↗</a>
-            <span class="pending">Live demo coming soon</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- ThreatTrail -->
-      <article class="project p-threat flip reveal">
-        <div class="project-visual" aria-hidden="true">
-          <div class="term">
-            <div class="term-bar"><i></i><i></i><i></i><span>soc-investigation.log</span></div>
-            <pre><span class="t-dim">2026-03-14 02:11:07</span> <span class="t-ok">INFO</span>  4624 logon  host=WS-07
-<span class="t-dim">2026-03-14 02:11:42</span> <span class="t-warn">WARN</span>  4688 proc   powershell -enc …
-<span class="t-dim">2026-03-14 02:12:03</span> <span class="t-bad">ALERT</span> T1059.001 matched
-<span class="t-dim">2026-03-14 02:12:19</span> <span class="t-warn">WARN</span>  lateral  WS-07 → SRV-02
-<span class="t-dim">2026-03-14 02:12:55</span> <span class="t-bad">ALERT</span> T1021.002 matched
-<span class="t-cur">▍</span></pre>
-          </div>
-        </div>
-        <div class="project-body">
-          <p class="meta"><span class="num">02</span> Security · Engineering</p>
-          <h3>ThreatTrail</h3>
-          <p class="sub">Security Operations Center (SOC) training environment</p>
-          <p>Hands-on training for investigating and understanding attack scenarios through simulated security events and log analysis.</p>
-          <ul class="points">
-            <li>Implemented project infrastructure and training workflows.</li>
-            <li>Worked through attack investigation scenarios using security logs and Mordor datasets.</li>
-            <li>Explored adversarial activity and security event investigation using MITRE ATT&amp;CK concepts.</li>
-          </ul>
-          <ul class="tags"><li>Python</li><li>Security logs</li><li>Mordor datasets</li><li>MITRE ATT&amp;CK</li></ul>
-          <div class="links">
-            <a href="https://github.com/marakiteferi/threat-trail" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Smart Document Search -->
-      <article class="project p-docs reveal">
-        <div class="project-visual" aria-hidden="true">
-          <svg viewBox="0 0 400 300">
-            <g class="axes" stroke-width="1"><path d="M40 260 H370 M40 260 V30"/></g>
-            <g class="cluster c1"><circle cx="110" cy="90" r="4"/><circle cx="128" cy="78" r="3"/><circle cx="96" cy="108" r="3.5"/><circle cx="135" cy="104" r="3"/><circle cx="117" cy="120" r="2.5"/></g>
-            <g class="cluster c2"><circle cx="280" cy="180" r="4"/><circle cx="300" cy="166" r="3"/><circle cx="262" cy="196" r="3"/><circle cx="296" cy="200" r="3.5"/><circle cx="312" cy="186" r="2.5"/></g>
-            <g class="cluster c3"><circle cx="190" cy="210" r="3"/><circle cx="170" cy="226" r="3"/><circle cx="205" cy="230" r="2.5"/></g>
-            <circle class="query" cx="285" cy="150" r="6"/>
-            <circle class="radius" cx="285" cy="150" r="48"/>
-            <text x="296" y="132" font-family="JetBrains Mono, monospace" font-size="10" class="qlabel">query ⟶ nearest meaning</text>
-          </svg>
-        </div>
-        <div class="project-body">
-          <p class="meta"><span class="num">03</span> Semantic Search · Engineering</p>
-          <h3>Smart Document Search</h3>
-          <p class="sub">Semantic search and intelligent information retrieval</p>
-          <p>A search application that makes document collections, including legal information, easier to explore by retrieving on meaning rather than relying only on exact keyword matches.</p>
-          <ul class="points">
-            <li>Built the application interface and supporting backend.</li>
-            <li>Explored embedding-based search and vector database integration.</li>
-          </ul>
-          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Pinecone</li></ul>
-          <div class="links">
-            <a href="https://github.com/marakiteferi/smart-document-search-application" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </div>
-      </article>
-
-
-      <!-- Job Assistant -->
-      <article class="project p-job flip reveal">
-        <div class="project-visual" aria-hidden="true">
-          <div class="chat">
-            <div class="msg in"><span class="ch">@ethio_jobs</span>Backend Developer (Node.js) · Addis Ababa · 2+ yrs …</div>
-            <div class="msg in am"><span class="ch">@jobs_et</span>የሶፍትዌር ኢንጂነር ክፍት የስራ ቦታ …</div>
-            <div class="ai"><span>Gemini</span> match against profiles</div>
-            <div class="msg out"><b>2 new matches for you</b>Backend Developer · 86 · APPLY<br>Software Engineer · 72 · CONSIDER</div>
-          </div>
-        </div>
-        <div class="project-body">
-          <p class="meta"><span class="num">04</span> Automation · LLM · Engineering</p>
-          <h3>Job Assistant</h3>
-          <p class="sub">LLM-powered job matching from Telegram channels</p>
-          <p>Reads Ethiopian job channels on Telegram in English and Amharic, uses Gemini with structured output to score how well each post fits each person (0–100, with a short reason), and delivers personal matches on Telegram.</p>
-          <ul class="points">
-            <li>Prefilters non-job posts and reposts, then analyses each batch in a single LLM call for all active people to keep costs low.</li>
-            <li>Runs unattended every day on GitHub Actions, with rate-limit handling and de-duplication of sent alerts.</li>
-            <li>Desktop app for fetching, reviewing and sending by hand, with sync between local and scheduled runs.</li>
-          </ul>
-          <ul class="tags"><li>Python</li><li>Gemini API</li><li>Telethon</li><li>SQLite</li><li>GitHub Actions</li><li>Tkinter</li></ul>
-          <div class="links">
-            <span class="pending">Private repository · available on request</span>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- ============ RESEARCH ============ -->
-    <section class="section" id="research">
-      <div class="label reveal"><span>03</span>Research</div>
-      <div class="research-head">
-        <h2 class="section-title reveal">How can machine learning make software <em>more secure</em>, and AI itself more <em>trustworthy</em>?</h2>
-        <p class="reveal muted">I'm particularly interested in how machine learning and AI techniques can improve software security, vulnerability identification, and the reliability of intelligent systems. My first independent study looks at privacy leakage through model explanations; I aim to develop this direction further through graduate research and collaboration.</p>
-      </div>
-      <ol class="interests reveal">
-        <li><span>AI for Cybersecurity</span></li>
-        <li><span>Security-Focused Machine Learning</span></li>
-        <li><span>Software Vulnerability Detection</span></li>
-        <li><span>Adversarial Machine Learning</span></li>
-        <li><span>Trustworthy &amp; Secure AI</span></li>
-        <li><span>Intelligent Security Analysis</span></li>
-      </ol>
-
-      <article class="rfeature reveal" id="deepleak">
-        <div class="rf-head">
-          <p class="meta"><span class="num">Independent research</span> Reproduction &amp; extension · Privacy in ML</p>
-          <h3>Membership Leakage via Model Explanations</h3>
-          <p class="sub">Can a model's explanations reveal whether a record was in its training data?</p>
-        </div>
-        <div class="rf-grid">
-          <div class="rf-text">
-            <p>An empirical reproduction of Shokri, Strobel &amp; Zick (2021), <em>On the Privacy Risks of Model Explanations</em>, extended with an attribution-clipping defence inspired by <em>DeepLeak</em> (Ben Hmida et al., IEEE SaTML 2026).</p>
-            <ul class="points">
-              <li>Trained target and shadow CNNs on disjoint CIFAR-10 splits; computed Saliency and Integrated Gradients attributions with Captum.</li>
-              <li>Built membership-inference attacks on explanation summary statistics and compared them with loss, logit-scaled (LiRA-style) and confidence-only baselines across three seeds.</li>
-              <li>Reported accuracy and TPR at 0.1%, 1% and 5% FPR, following current MIA evaluation practice.</li>
-              <li>Identified a softmax-saturation tie artifact that zeroes the loss attack's low-FPR TPR, and fixed it with a logit-scaled score.</li>
-              <li>Evaluated attribution clipping (90th–99th percentile) as a mitigation: it reduced attack accuracy by under one point, suggesting simple clipping is not enough.</li>
-            </ul>
-            <ul class="tags"><li>PyTorch</li><li>Captum</li><li>scikit-learn</li><li>Membership inference</li><li>Explainable AI</li></ul>
-            <div class="links">
-              <a href="https://github.com/marakiteferi/Deep_leak" target="_blank" rel="noopener">Code &amp; results ↗</a>
-              <a href="https://arxiv.org/abs/1907.00164" target="_blank" rel="noopener">Original paper ↗</a>
-              <a href="https://arxiv.org/abs/2601.03429" target="_blank" rel="noopener">DeepLeak ↗</a>
-            </div>
-          </div>
-          <figure class="rf-chart" aria-label="Attack accuracy, mean of three seeds">
-            <figcaption>Attack accuracy · CIFAR-10 · mean of 3 seeds</figcaption>
-            <div class="bars">
-              <div class="bar"><span class="b-label">Loss / logit-scaled</span><span class="b-track"><span class="b-fill" style="--v:64.76"></span></span><span class="b-val">64.8%</span></div>
-              <div class="bar hot"><span class="b-label">Integrated Gradients</span><span class="b-track"><span class="b-fill" style="--v:54.07"></span></span><span class="b-val">54.1%</span></div>
-              <div class="bar hot"><span class="b-label">Saliency</span><span class="b-track"><span class="b-fill" style="--v:51.61"></span></span><span class="b-val">51.6%</span></div>
-              <div class="bar"><span class="b-label">Confidence only</span><span class="b-track"><span class="b-fill" style="--v:49.43"></span></span><span class="b-val">49.4%</span></div>
-              <div class="chance" aria-hidden="true"><span>chance 50%</span></div>
-            </div>
-            <p class="rf-note">Label-agnostic explanation attacks leak more than confidence vectors alone; loss-based attacks dominate due to the train/test generalization gap.</p>
-          </figure>
-        </div>
-      </article>
-
-      <div class="pubs reveal" id="publications">
-        <div class="pubs-col">
-          <h3>Research in progress</h3>
-          <p class="muted">Further experiments on explanation privacy and AI for security will appear here as they develop.</p>
-          <!-- Add entries like:
-          <article class="pub"><p class="pub-meta">2027 · Preprint</p><h4>Title</h4><p>One-line summary.</p><a href="#">PDF ↗</a></article> -->
-        </div>
-        <div class="pubs-col">
-          <h3>Publications</h3>
-          <p class="muted">No publications yet.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SKILLS ============ -->
-    <section class="section" id="skills">
-      <div class="label reveal"><span>04</span>Technical Skills</div>
-      <div class="skills">
-        <div class="skill-group reveal"><h3>Languages</h3><p>Python · TypeScript · JavaScript · SQL</p></div>
-        <div class="skill-group reveal"><h3>Frontend</h3><p>React · Next.js · HTML5 · CSS3 · Tailwind CSS</p></div>
-        <div class="skill-group reveal"><h3>Backend</h3><p>Node.js · Express.js · REST APIs · Prisma ORM · Drizzle ORM</p></div>
-        <div class="skill-group reveal"><h3>Data &amp; Infrastructure</h3><p>PostgreSQL · Supabase · SQLite · Pinecone · Cloudinary · Git &amp; GitHub · GitHub Actions · Vercel</p></div>
-        <div class="skill-group reveal"><h3>AI &amp; Data</h3><p>PyTorch · Captum · scikit-learn · LLM integration (Gemini) · Semantic search · Information retrieval · OCR integration</p></div>
-        <div class="skill-group reveal"><h3>Security</h3><p>Membership inference attacks · Role-based access control · Application security · Cryptographic hashing · Security event analysis · SOC investigation</p></div>
-      </div>
-    </section>
-
-    <!-- ============ EDUCATION ============ -->
-    <section class="section" id="education">
-      <div class="label reveal"><span>05</span>Education</div>
-      <div class="edu reveal">
-        <div class="edu-years">
-          <!-- TODO: replace with real years, e.g. 2020 – 2025 -->
-          <span>B.Sc.</span>
-        </div>
-        <div class="edu-main">
-          <h3>B.Sc. in Computer Science and Engineering</h3>
-          <p class="edu-school">Adama Science and Technology University (ASTU) · Adama, Ethiopia</p>
-          <p class="edu-note"><span>Final-year project</span> E-Flow: an intelligent document tracking and workflow management system with RBAC and hash-chained document integrity verification.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SERVICES ============ -->
-    <section class="section" id="services">
-      <div class="label reveal"><span>06</span>Services</div>
-      <div class="services-head">
-        <h2 class="section-title reveal">Reliable software for teams that need it to <em>work</em>.</h2>
-        <p class="muted reveal">I take on a limited number of freelance projects, from first idea to deployed product.</p>
-      </div>
-      <ul class="services">
-        <li class="reveal"><span class="s-num">i.</span><h3>Full-stack web applications</h3><p>From data model to polished interface, built with React, Next.js and Node.</p></li>
-        <li class="reveal"><span class="s-num">ii.</span><h3>Backend &amp; REST APIs</h3><p>Clean, documented APIs with authentication and access control.</p></li>
-        <li class="reveal"><span class="s-num">iii.</span><h3>Database design &amp; integration</h3><p>PostgreSQL schemas, migrations, and integrations that scale with you.</p></li>
-        <li class="reveal"><span class="s-num">iv.</span><h3>Workflow automation</h3><p>Turning manual approval chains and paperwork into tracked digital flows.</p></li>
-        <li class="reveal"><span class="s-num">v.</span><h3>Business websites &amp; dashboards</h3><p>Fast, accessible sites and internal tools your team will actually use.</p></li>
-        <li class="reveal"><span class="s-num">vi.</span><h3>Intelligent search &amp; documents</h3><p>Semantic search, document management, and OCR-powered pipelines.</p></li>
+      <ul class="svc">
+        <li><span class="s-i">01</span><h3>Full-stack web apps</h3><p>From data model to interface, in React, Next.js and Node.</p></li>
+        <li><span class="s-i">02</span><h3>Backends &amp; APIs</h3><p>REST APIs with authentication and proper access control.</p></li>
+        <li><span class="s-i">03</span><h3>Databases</h3><p>PostgreSQL schemas, migrations and integrations.</p></li>
+        <li><span class="s-i">04</span><h3>Workflow automation</h3><p>Paper approval chains turned into tracked digital flows.</p></li>
+        <li><span class="s-i">05</span><h3>Websites &amp; dashboards</h3><p>Fast, accessible sites and admin tools your staff can run.</p></li>
+        <li><span class="s-i">06</span><h3>Search &amp; documents</h3><p>Semantic search, document management and OCR pipelines.</p></li>
       </ul>
 
-      <article class="client reveal">
-        <div class="client-visual" aria-hidden="true">
-          <span>EN</span><span>አማ</span><span>OM</span>
-        </div>
-        <div class="client-body">
-          <p class="meta"><span class="num">Client work</span> Hospitality · Full-stack</p>
+      <article class="client">
+        <div class="client-langs" aria-hidden="true"><span>EN</span><span>አማ</span><span>OM</span></div>
+        <div>
+          <p class="tag">(Client work)</p>
           <h3>Mame Adama Hotel</h3>
-          <p>Public website and admin dashboard for a hotel in Adama, in English, Amharic and Afaan Oromoo. Staff manage rooms, dining, conference spaces, offers, blog, gallery and page copy without touching code.</p>
-          <ul class="points">
-            <li>Server-only data access through Drizzle ORM on Supabase Postgres, with the public Data API locked down.</li>
-            <li>Admin-only auth, server-signed Cloudinary uploads, and a server-side admin check on every action.</li>
-          </ul>
-          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>next-intl</li><li>Supabase</li><li>Drizzle ORM</li><li>Cloudinary</li><li>Tailwind CSS</li></ul>
+          <p>A public website and admin dashboard in English, Amharic and Afaan Oromoo. Staff update rooms, dining, conference spaces, offers, the blog and the gallery without touching code. Data stays server-side through Drizzle on Supabase, uploads are signed by the server, and every admin action is checked.</p>
+          <p class="p-stack">Next.js · TypeScript · next-intl · Supabase · Drizzle ORM · Cloudinary</p>
         </div>
       </article>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="section contact" id="contact">
-      <div class="label reveal"><span>07</span>Contact</div>
-      <h2 class="contact-title reveal">Have a project or research idea in mind?<br><em>Let's build something useful.</em></h2>
-      <p class="muted reveal">Open to research collaborations, graduate research opportunities, and freelance software development projects.</p>
-      <a class="email reveal" href="mailto:marakiteferi2@gmail.com">marakiteferi2@gmail.com <span aria-hidden="true">↗</span></a>
-      <div class="socials reveal">
-        <a href="https://github.com/marakiteferi" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/maraki-teferi-4bb73a374/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="cv/Maraki-Teferi-Kassa-CV.pdf" download>CV (PDF)</a>
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+      <p class="tag">(05 · Contact)</p>
+      <h2 class="contact-big">
+        <span class="mask"><span>Have a project</span></span>
+        <span class="mask"><span>or a research idea?</span></span>
+      </h2>
+      <a class="mail" href="mailto:marakiteferi2@gmail.com" data-cursor="Write">
+        <span class="mail-text">marakiteferi2@gmail.com</span><span class="mail-arrow" aria-hidden="true">↗</span>
+      </a>
+      <div class="contact-row">
+        <p>Open to research collaborations, graduate research positions and freelance projects.</p>
+        <ul>
+          <li><a href="https://github.com/marakiteferi" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/maraki-teferi-4bb73a374/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="cv/Maraki-Teferi-Kassa-CV.pdf" download>CV (PDF) ↓</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <span>© <span id="year">2026</span> Maraki Teferi Kassa</span>
-    <span>Adama, Ethiopia</span>
+  <footer class="foot">
+    <p class="foot-name" aria-hidden="true">Maraki Teferi Kassa</p>
+    <div class="foot-row">
+      <span>© <span id="year">2026</span></span>
+      <span>Adama, Ethiopia</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
   </footer>
 
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
   <script src="main.js" defer></script>
 </body>
 </html>
