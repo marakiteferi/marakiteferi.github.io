@@ -19,3 +19,6 @@ Motion uses GSAP + ScrollTrigger and Lenis, vendored in `vendor/` so nothing loa
 2. Push these files to the `main` branch root.
 3. Settings → Pages → Source: Deploy from branch → `main` / root.
 The site goes live at https://marakiteferi.github.io/
+
+## Caching
+`index.html` loads `style.css` and `main.js` with a `?v=…` tag. After changing either file, bump that tag (any new value, e.g. the commit hash) so returning visitors don't get an old cached copy alongside the new page.
